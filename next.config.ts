@@ -3,6 +3,14 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "standalone",
   trailingSlash: true,
+  // BabyLoveGrowth article images (/blog). Specific host only: "*" would make the optimizer an open image proxy.
+  // shortcut: host guessed before the first article; if hero images 400, add the real host from hero_image_url.
+  images: {
+    remotePatterns: [
+      { protocol: "https", hostname: "babylovegrowth.ai" },
+      { protocol: "https", hostname: "**.babylovegrowth.ai" },
+    ],
+  },
   async headers() {
     return [
       {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Breadcrumbs, CtaBand } from "@/components/Sections";
 import { og } from "@/lib/og";
@@ -42,8 +43,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         </p>
         <h1 className="mt-3 text-4xl font-bold leading-tight text-navy-900">{a.title}</h1>
         {a.hero_image_url && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={a.hero_image_url} alt={a.title} className="mt-7 w-full rounded-2xl border border-slate-200 shadow-sm" />
+          <Image src={a.hero_image_url} alt={a.title} width={1600} height={900} priority className="mt-7 h-auto w-full rounded-2xl border border-slate-200 shadow-sm" />
         )}
         <div
           className="prose-emb mt-8 space-y-5 leading-relaxed text-slate-700 [&_a]:font-medium [&_a]:text-brand-600 [&_a]:underline [&_h2]:mt-10 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-navy-900 [&_h3]:mt-6 [&_h3]:text-xl [&_h3]:font-semibold [&_h3]:text-navy-900 [&_li]:ml-5 [&_li]:list-disc [&_strong]:text-navy-900 [&_table]:w-full [&_table]:border-collapse [&_table]:text-sm [&_td]:border [&_td]:border-slate-200 [&_td]:p-2.5 [&_th]:border [&_th]:border-slate-200 [&_th]:bg-slate-50 [&_th]:p-2.5 [&_th]:text-left [&_ul]:space-y-1.5 [&_img]:rounded-xl"
