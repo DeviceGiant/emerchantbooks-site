@@ -40,6 +40,10 @@ const FAQS = [
     a: "Arlington, Irving, Grand Prairie, Denton, Carrollton, Garland, Grapevine and Lewisville are the core, and everything between them. We're based in Plano, so nothing on this list is more than about forty minutes out. Distance never changes the service or the price; it changes which highway we take.",
   },
   {
+    q: "Is there a bookkeeping service near me in Irving with monthly pricing?",
+    a: "Yes. Local Full-Service bookkeeping for Dallas-Fort Worth businesses runs $299-1,200/mo depending on volume and systems, with books closed by the 10th business day. Catch-up work is quoted flat before we start.",
+  },
+  {
     q: "Do you do QuickBooks cleanup in Arlington and Irving?",
     a: "Yes. Mid-cities cleanups usually involve a POS, a marketplace channel and a bank feed that stopped agreeing with each other years ago. We rebuild the file to accrual, reconcile every account and separate storefront from online revenue, quoted flat before we start. If the existing file is beyond repair, we build a clean one and preserve your history.",
   },
@@ -150,6 +154,33 @@ export default function ArlingtonIrvingPage() {
               and Collin County is covered from{" "}
               <Link href="/bookkeeping-services-plano-frisco/" className="font-medium text-brand-600 underline">the Plano office</Link>.
               This page is for everyone in between.
+            </p>
+          </div>
+
+          <h2 className="mt-12 text-2xl font-bold text-navy-900">Monthly bookkeeping and accounting services in Arlington and Irving</h2>
+          <div className="mt-6 space-y-5 leading-relaxed text-slate-600">
+            <p>
+              Monthly bookkeeping services near you should mean a named person doing the same list every month: bank and card reconciliation, accounts payable and receivable, sales tax, payroll coordination and a close with a P&amp;L and balance sheet. For Arlington and Irving businesses, our Local Full-Service plan covers that for $299-1,200/mo, depending on transaction volume and how many systems feed the books.
+            </p>
+            <p>
+              Monthly accounting services also include the questions: what your margin is by product or location, what you owe in sales tax, whether cash will cover next quarter. Books close by the 10th business day, and we meet at your location or ours.
+            </p>
+          </div>
+
+          <h2 className="mt-12 text-2xl font-bold text-navy-900">Catch-up bookkeeping services for Arlington and Irving businesses</h2>
+          <div className="mt-6 space-y-5 leading-relaxed text-slate-600">
+            <p>
+              If months or years are unbooked, catch-up bookkeeping rebuilds them from bank feeds, POS and marketplace reports and invoices, then reconciles each account to the statements. The quote is flat and written before we start, at a discount to monthly rates. A typical Irving or Arlington backlog takes a few weeks.
+            </p>
+            <p>
+              On the Local Full-Service plan, the first three months of catch-up are free when you move to us, and we handle the handoff from your old bookkeeper.
+            </p>
+          </div>
+
+          <h2 className="mt-12 text-2xl font-bold text-navy-900">QuickBooks cleanup in Arlington and Irving</h2>
+          <div className="mt-6 space-y-5 leading-relaxed text-slate-600">
+            <p>
+              A QuickBooks cleanup audits the chart of accounts, reconciliations, inventory and sales tax, fixes what is off and keeps your history. You hear back within a week of sharing access, with a flat quote for the work. The file stays in your own QuickBooks subscription.
             </p>
           </div>
 

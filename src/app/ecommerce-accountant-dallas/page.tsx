@@ -124,6 +124,16 @@ export default function DallasPage() {
             </p>
           </div>
 
+          <h2 className="mt-12 text-2xl font-bold text-navy-900">Shopify bookkeeping in Dallas</h2>
+          <div className="mt-6 space-y-5 leading-relaxed text-slate-600">
+            <p>
+              Shopify bookkeeping near you comes down to matching Shopify Payments payouts to orders. Each payout is net of processing fees, refunds and chargebacks, so a bank deposit never equals sales. We post each payout at summary level, split into sales, fees, refunds and sales tax, and book COGS when inventory sells.
+            </p>
+            <p>
+              For Dallas sellers that includes Texas sales tax kept out of revenue, shipping and app costs broken out, and any other channel, such as Amazon or a wholesale account, in the same file. Our published plans start at $1,250/mo for brands at $100K-$250K a month, with Books Lite at $149/mo for smaller stores. See our <Link href="/shopify-bookkeeping-services/" className="font-medium text-brand-600 underline">Shopify bookkeeping services</Link> for the full scope.
+            </p>
+          </div>
+
           <h2 className="mt-12 text-2xl font-bold text-navy-900">Brick-and-mortar and hybrid DFW businesses: you're welcome here too</h2>
           <div className="mt-6 space-y-5 leading-relaxed text-slate-600">
             <p>

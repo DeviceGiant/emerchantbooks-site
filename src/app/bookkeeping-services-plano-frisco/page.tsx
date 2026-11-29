@@ -7,7 +7,7 @@ import { SITE } from "@/lib/site";
 import { pageImage } from "@/content/images";
 import { og } from "@/lib/og";
 
-const TITLE = "Plano Bookkeeper | Accounting for Plano & Frisco Businesses";
+const TITLE = "Bookkeeping Services Plano & Frisco, TX";
 const DESCRIPTION =
   "Bookkeeper in Plano, TX serving Frisco, McKinney, Allen and Richardson. Ecommerce and small business bookkeeping services, same-day meetings, day-10 close.";
 
@@ -42,6 +42,10 @@ const FAQS = [
   {
     q: "Is it ecommerce only, or do you take local Plano businesses?",
     a: "Both, locally. The national practice is ecommerce-only with a $100K/mo floor, but our Plano office also serves established North DFW brick-and-mortar and hybrid businesses: retail on Square or Shopify POS, med spas and clinics with product revenue, wholesale operations. Everything lands in a clean QuickBooks or Xero file you own, quoted flat.",
+  },
+  {
+    q: "Do you offer bookkeeping near me in Frisco, with monthly or catch-up options?",
+    a: "Yes, both. Monthly bookkeeping for Plano and Frisco businesses runs $299-1,200/mo on our Local Full-Service plan, and catch-up or cleanup work is quoted flat before we start. The office is in Plano, a short drive from most of Frisco.",
   },
   {
     q: "Do you do QuickBooks cleanup in Plano and Frisco?",
@@ -163,6 +167,36 @@ export default function PlanoFriscoPage() {
               and whether they post COGS when you buy inventory or when you sell it. A Plano bookkeeper who answers
               &ldquo;as revenue&rdquo; and &ldquo;when you buy it&rdquo; will cost you far more than the fee difference
               at tax time.
+            </p>
+          </div>
+
+          <h2 className="mt-12 text-2xl font-bold text-navy-900">Catch-up and cleanup bookkeeping in Frisco and Plano</h2>
+          <div className="mt-6 space-y-5 leading-relaxed text-slate-600">
+            <p>
+              Behind on your books? Catch-up bookkeeping means we rebuild the months you missed from bank feeds, sales channel reports and supplier invoices, then reconcile every account to the statements. A bookkeeping cleanup is the same job on a file that exists but can&rsquo;t be trusted: deposits booked as revenue, duplicate entries, accounts that never reconciled.
+            </p>
+            <p>
+              Cleanup for a Frisco or Plano business is quoted flat, in writing, before we start, at a discount to monthly rates. Most files take a few weeks depending on how many months are open. On our Local Full-Service plan ($299-1,200/mo), the first three months of catch-up come free when you move to us, along with a handled handoff from your old bookkeeper.
+            </p>
+          </div>
+
+          <h2 className="mt-12 text-2xl font-bold text-navy-900">QuickBooks cleanup and Xero setup in Frisco</h2>
+          <div className="mt-6 space-y-5 leading-relaxed text-slate-600">
+            <p>
+              A QuickBooks cleanup starts with an audit of the file: chart of accounts, bank and card reconciliations, inventory, sales tax and the opening balances. We fix what is wrong, keep your history and hand back a file your CPA can open without questions. If you are choosing software, we also set up new Xero files with the right chart of accounts, bank feeds and sales channel connections.
+            </p>
+            <p>
+              Both are done in your own subscription, so you keep the file whether or not you stay with us. Frisco owners usually have a first answer within a week of sharing access, and a flat quote for the fix after that.
+            </p>
+          </div>
+
+          <h2 className="mt-12 text-2xl font-bold text-navy-900">Monthly bookkeeping in Frisco and Plano</h2>
+          <div className="mt-6 space-y-5 leading-relaxed text-slate-600">
+            <p>
+              Monthly bookkeeping is the recurring work once the books are clean: reconciliations, accounts payable and receivable, sales tax, payroll coordination and a month-end close you can read. Local Full-Service for Dallas-Fort Worth businesses runs $299-1,200/mo depending on transaction volume and how many systems we connect, and ecommerce plans are on the public rate card.
+            </p>
+            <p>
+              Books are closed by the 10th business day. You get a P&amp;L and balance sheet each month, and a named bookkeeper you can reach by phone or at the Plano office.
             </p>
           </div>
 

@@ -789,6 +789,13 @@ export const SERVICES: ServiceContent[] = [
     ],
     body: [
       {
+        h2: "How to set up QuickBooks for ecommerce",
+        paras: [
+          "Setting up QuickBooks for ecommerce takes six steps. First, pick QuickBooks Online Plus so you get class tracking and inventory. Second, build a chart of accounts with separate sales, fee, refund and clearing accounts for each channel. Third, connect your bank and card feeds and add rules. Fourth, set up each sales channel to post settlement summaries, for example through A2X or Link My Books, instead of order by order.",
+          "Fifth, choose an inventory method that fits your size and set up opening balances. Sixth, register your sales tax agencies and reconcile the first month before you trust the reports. Expect a few days of work for a single channel and longer with several. We do all six in your own subscription, then run the monthly close.",
+        ],
+      },
+      {
         h2: "Already on QuickBooks? We fix, not restart",
         paras: [
           "Most clients arrive with an existing QBO file that's 70% right. We audit it, fix the structure, clean the backlog if there is one, and keep the history. Starting a new file is the last resort, not the sales pitch.",
@@ -1385,7 +1392,7 @@ export const SERVICES: ServiceContent[] = [
     h1: "WooCommerce accounting and bookkeeping for stores that own their stack",
     lead: "You chose WordPress for control and lower fees. The cost is that nothing reconciles itself: Stripe, PayPal and Square each pay on their own schedule, and there's no native accounting layer at all. We close that gap every month.",
     intro: [
-      "WooCommerce runs a quarter of the world's online stores and has no built-in bookkeeping story. Shopify sellers at least get one payments dashboard; a WooCommerce store typically runs two or three gateways at once, each netting its own fees before payout, plus whatever the plugin stack does to order data along the way.",
+      "WooCommerce bookkeeping means reconciling each payment gateway's payouts (Stripe, PayPal, Square) back to your WooCommerce orders, booking fees, refunds and sales tax separately, and closing the month in QuickBooks or Xero. We do that for you each month, with books closed by the 10th business day. WooCommerce runs a quarter of the world's online stores and has no built-in bookkeeping story. Shopify sellers at least get one payments dashboard; a WooCommerce store typically runs two or three gateways at once, each netting its own fees before payout, plus whatever the plugin stack does to order data along the way.",
       "We reconcile each gateway's payouts back to your WooCommerce order data, so your books, your admin dashboard and your bank finally agree, in a QuickBooks or Xero file you own. It's a dedicated WooCommerce bookkeeping service from a firm that treats self-hosted stores as first-class, not as Shopify with extra steps.",
           "Store owners get here searching for an accountant for WooCommerce, outsourced WooCommerce bookkeeping, or online bookkeeping that can untangle gateway sprawl and 1099-K reporting across processors. Same destination: clean monthly books in your own file.",
 ],
